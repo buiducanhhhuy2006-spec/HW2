@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Student">
+    <meta name="description" content="Web Design for Everybody - Home Page">
+    <title>Web Design for Everybody | Home</title>
+    <link rel="stylesheet" href="css/hw2.css">
+</head>
+<body>
+
+    <header>
+        <!-- Step 2: "Skip to Main Content" link -->
+        <a href="#main-content">Skip to Main Content</a>
+        <h1>Web Design for Everybody</h1>
+    </header>
+
+    <!-- Step 4: nav uses inline-block, width ~80% -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="html5.html">HTML5</a></li>
+            <li><a href="css3.html">CSS3</a></li>
+        </ul>
+    </nav>
+
+    <!-- Step 2: id="main-content" added to main -->
+    <main id="main-content">
+        <h2>Welcome</h2>
+        <p>
+            This is a companion site for the Web Design for Everybody course. 
+            The four main topics we will cover are HTML5, CSS3, JavaScript, 
+            and Responsive Design. The focus is on best practices and accessibility.
+        </p>
+        <p>
+            The best way to learn web design is with hands-on learning. 
+            While this site looks great, you can see how it was built step by step — 
+            starting with just HTML, adding CSS for layout, and then JavaScript for interactivity.
+        </p>
+
+        <!-- Step 6 & 7 & 8: Grid layout with images -->
+        <div class="grid">
+            <div class="park">
+                <img src="images/park1.jpg" alt="Beautiful park scenery with trees">
+                <p>Autumn Park</p>
+            </div>
+            <div class="park">
+                <img src="images/park2.jpg" alt="Green park with walking paths">
+                <p>Spring Garden</p>
+            </div>
+            <div class="park">
+                <img src="images/park3.jpg" alt="Lakeside park view">
+                <p>Lakeside Park</p>
+            </div>
+            <div class="park">
+                <img src="images/park4.jpg" alt="City park with benches">
+                <p>City Park</p>
+            </div>
+        </div>
+
+        <!-- Step 9: Flex layout -->
+        <div class="flex">
+            <img src="images/park1.jpg" alt="Park scenery one">
+            <img src="images/park2.jpg" alt="Park scenery two">
+            <img src="images/park3.jpg" alt="Park scenery three">
+            <img src="images/park4.jpg" alt="Park scenery four">
+        </div>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2024 by Web Design for Everybody</p>
+    </footer>
+
+</body>
+</html>
